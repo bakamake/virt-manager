@@ -3,6 +3,8 @@
 *.gmo
 
 /build
+/dist/
+/.build-tarball.*/
 
 /.coverage
 

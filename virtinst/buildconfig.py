@@ -56,7 +56,7 @@ class _BuildConfig:
         self.icon_dir = None
         self.gsettings_dir = None
         self.running_from_srcdir = _running_from_srcdir
-        self._set_paths_by_prefix(_get_param("prefix", "/usr"))
+        self._set_paths_by_prefix(os.environ.get("VIRT_MANAGER_PREFIX", _get_param("prefix", "/usr")))
 
     def _set_paths_by_prefix(self, prefix):
         self.prefix = prefix
